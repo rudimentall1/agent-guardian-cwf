@@ -37,3 +37,11 @@ deslop-please --language auto --json
 ## Coverage limits
 
 Solidity contracts are not scanned. JavaScript field-leak coverage is partial and limited by what the upstream TypeScript indexer resolves. This is not a smart-contract audit and does not replace Hardhat, Slither, or adversarial tests.
+
+## Initial scan baseline — 2026-11-28
+
+The first completed scan is [Architecture Audit run #46113435612](https://github.com/rudimentall1/agent-guardian-cwf/actions/runs/46113435612) against source head `9b835126965b1934ceb0fb3dac3872fddfba823c`. The analyzer returned exit code `1` with **1 diagnostics** (1 wide-directory). This is a review baseline, not a list of confirmed defects.
+
+`contracts-test/` contains 20 entries. No module cycles, tangles, field leaks, shallow modules, or long files were reported in the discovered TypeScript/JavaScript projects. Solidity contracts were not scanned.
+
+The JSON report and indexer stderr are available in [artifact 15250049000](https://github.com/rudimentall1/agent-guardian-cwf/actions/runs/46113435612/artifacts/15250049000), retained for 14 days. No application source was changed and no diagnostic was suppressed. Keep this as a dated snapshot rather than a claim about later commits.
